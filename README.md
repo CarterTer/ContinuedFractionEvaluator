@@ -1,5 +1,6 @@
 # Continued Fraction Evaluator
 Authors: Carter Terpening, Tysen Reed
+
 Author Contributions:
 GitHub Repo/Code: 70% Tysen Reed (Problems 1, 2 ,3, Final Problems) 30% Carter Terpening (Problems 4, 5)
 Project Report: 50% Tysen Reed (References, AI usage statement, author contributions) 50% Carter Terpening (Project Overview, Figures)
